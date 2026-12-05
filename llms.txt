@@ -1,0 +1,9 @@
+# /Islamabad Law Firm/
+
+Canonical Origin: https://haseeb-demo.github.io/islamabad-law-firm
+
+## LLM Resources
+
+- [Full Content](https://haseeb-demo.github.io/islamabad-law-firm/llms-full.txt): Complete page content in markdown format.
+- [sitemap.xml](https://haseeb-demo.github.io/islamabad-law-firm/sitemap.xml): XML sitemap for search engines and crawlers.
+- [robots.txt](https://haseeb-demo.github.io/islamabad-law-firm/robots.txt): Crawler rules and permissions.
